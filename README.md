@@ -1,1 +1,1 @@
-# Programa_de_gesti-n_de_hojas_de_vida_-PGDHV-
+# Programa_de_gestion_de_hojas_de_vida_PGDHV-
